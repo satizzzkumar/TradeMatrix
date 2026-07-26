@@ -8,5 +8,5 @@ import androidx.hilt.navigation.compose.hiltViewModel
 fun LoginScreen(
     onNavigateToDashboard: () -> Unit
 ) {
-    Text("Login Screen")
+    Text("Welcome Login Screen")
 }
