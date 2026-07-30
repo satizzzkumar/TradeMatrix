@@ -24,27 +24,5 @@ class MainActivity : ComponentActivity() {
     }
 }
 
-@Composable
-fun TradingAppNavigation() {
-    val navController = rememberNavController()
 
-    NavHost(
-        navController = navController,
-        startDestination = "login_screen"
-    ) {
-        composable("login_screen") {
-            LoginScreen(
-                onNavigateToDashboard = {
-                    navController.navigate("dashboard_screen") {
-                        popUpTo("login_screen") { inclusive = true }
-                    }
-                }
-            )
-        }
-
-        composable("dashboard_screen") {
-            // DashboardScreen()
-        }
-    }
-}
 

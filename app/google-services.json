@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "947970116675",
+    "project_id": "tradematrix-834b2",
+    "storage_bucket": "tradematrix-834b2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:947970116675:android:0cdbdb594179cb571c58f6",
+        "android_client_info": {
+          "package_name": "com.snv.tradematrix"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "947970116675-ja4qqqi2eince0spm70d6eemqiq7vrpu.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.snv.tradematrix",
+            "certificate_hash": "5085c6b3551c17bac496869a1dafe4f9d6a19385"
+          }
+        },
+        {
+          "client_id": "947970116675-2g4jvnliv8bscdgmhni8gad36fcfenq8.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB46HWPB-9qAe-4WIE_PsRYsg2NyH6iVv0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "947970116675-2g4jvnliv8bscdgmhni8gad36fcfenq8.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
