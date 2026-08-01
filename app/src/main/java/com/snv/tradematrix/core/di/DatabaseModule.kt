@@ -13,7 +13,7 @@ import javax.inject.Singleton
 
 @Module
 @InstallIn(SingletonComponent::class)
-class DatabaseModule {
+object DatabaseModule {
 
     @Provides
     @Singleton
@@ -24,14 +24,14 @@ class DatabaseModule {
             context,
             TradeMatrixDatabase::class.java,
             "tradematrix_db"
-        ).build()
+        )
+            .fallbackToDestructiveMigration()
+            .build()
     }
 
     @Provides
     @Singleton
     fun provideUserSessionDao(
         database: TradeMatrixDatabase
-    ): UserSessionDao {
-        return database.userSessionDao()
-    }
+    ): UserSessionDao = database.userSessionDao()
 }

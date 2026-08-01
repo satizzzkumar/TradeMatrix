@@ -14,4 +14,7 @@ interface UserSessionDao {
 
     @Query("SELECT * FROM user_session WHERE id = 1")
     fun getUserSession(): Flow<UserSessionEntity?>
+
+    @Query("DELETE FROM user_session WHERE id = 1")
+    suspend fun clearSession()
 }

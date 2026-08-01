@@ -15,7 +15,7 @@ import javax.inject.Inject
 class GoogleAuthUiProvider @Inject constructor(
     private val firebaseAuth: FirebaseAuth
 ) {
-    suspend fun signIn(activity: Activity): Result<Unit> {
+    suspend fun signIn(activity: Activity): Result<String?> {
         return try {
             val credentialManager = CredentialManager.create(activity)
 
@@ -46,8 +46,8 @@ class GoogleAuthUiProvider @Inject constructor(
                     null
                 )
 
-                firebaseAuth.signInWithCredential(firebaseCredential).await()
-                Result.success(Unit)
+                val authResult = firebaseAuth.signInWithCredential(firebaseCredential).await()
+                Result.success(authResult.user?.email)
             } else {
                 Result.failure(IllegalStateException("Invalid Google credential"))
             }

@@ -14,6 +14,7 @@ import javax.inject.Inject
 class SplashViewModel @Inject constructor(
     loginRepository: LoginRepository
 ) : ViewModel() {
+
     val sessionState: StateFlow<SessionState> =
         loginRepository.getUserSession()
             .map { session ->
